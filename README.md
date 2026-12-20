@@ -23,6 +23,7 @@ AIPINTAI 官网首页设有 16 个工具与资源分类。点击分类名称即�
 | [视频工具](https://www.aipintai.com/sort/4) | 视频生成、剪辑和制作辅助工具。可用于制作短视频、处理字幕，或将图片与脚本做成视频素材。 |
 | [写作工具](https://www.aipintai.com/sort/1) | 文案起草、改写、润色和写作辅助工具。可用于文章、邮件、产品介绍等，首页收录示例包括 Markdown 编辑器 Inke。 |
 | [办公工具](https://www.aipintai.com/sort/8) | 面向日常工作与知识管理的工具。可用于整理笔记、管理资料或辅助执行重复任务，首页收录示例包括 Obsidian 和 HappyCapy。 |
+| Productivity | [ReMynd](https://remyndai.com) |
 
 ### 行业应用与内容检查
 
